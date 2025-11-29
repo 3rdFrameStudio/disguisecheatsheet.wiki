@@ -36,5 +36,14 @@ Focus Near - `GET /cgi-bin/aw_ptz?cmd=%23AXF555&res=1 HTTP/1.0\13\10\13\10`
 Focus Variable - `GET /cgi-bin/aw_ptz?cmd=%23AXF\%&res=1 HTTP/1.0\13\10\13\10`  
 *Needs a Hex Variable  
 
+## Tally 
+Tally Off - `GET /cgi-bin/aw_ptz?cmd=%23TAA&res=0 HTTP/1.0\13\10\13\10`  
+Tally On - `GET /cgi-bin/aw_ptz?cmd=%23TAA&res=1 HTTP/1.0\13\10\13\10`  
+
+Tally Lamp Disabled - `GET /cgi-bin/aw_ptz?cmd=%23LMP0&res=1 HTTP/1.0\13\10\13\10`  
+Tally Lamp Enabled - `GET /cgi-bin/aw_ptz?cmd=%23LMP1&res=1 HTTP/1.0\13\10\13\10`  
+
+
+
 # Full Command List
 [Panasonic Interface Specifications](https://eww.pass.panasonic.co.jp/pro-av/support/content/guide/DEF/UE150/AW-UE150HE145_InterfaceSpecification_E.pdf)
