@@ -33,9 +33,8 @@ Auto Focus - `GET /cgi-bin/aw_ptz?cmd=%23D11&res=1 HTTP/1.0\13\10\13\10`
 Manual Focus - `GET /cgi-bin/aw_ptz?cmd=%23D10&res=1 HTTP/1.0\13\10\13\10`  
 One Touch Focus - `GET /cgi-bin/aw_cam?cmd=OSE:69:1&res=1 HTTP/1.0\13\10\13\10`  
 Focus Near - `GET /cgi-bin/aw_ptz?cmd=%23AXF555&res=1 HTTP/1.0\13\10\13\10`  
-Focus Variable - `GET /cgi-bin/aw_ptz?cmd=%23AXF\%&res=1 HTTP/1.0\13\10\13\10`
-* Needs a Hex Variable  
-* Test
+Focus Variable - `GET /cgi-bin/aw_ptz?cmd=%23AXF\%&res=1 HTTP/1.0\13\10\13\10`  
+*Needs a Hex Variable  
 
 # Full Command List
 [Panasonic Interface Specifications](https://eww.pass.panasonic.co.jp/pro-av/support/content/guide/DEF/UE150/AW-UE150HE145_InterfaceSpecification_E.pdf)
