@@ -1,4 +1,5 @@
-In d3Manager Right click on the Project folder and open `Advanced Project Settings`
+## Enabling 10bit Color Edids
+### In d3Manager Right click on the Project folder and open `Advanced Project Settings`
 
 * Scroll to the bottom and on the first empty line type `enableColourFormat`
   * This will add an option under experimental to allow for setting the color format of each output
