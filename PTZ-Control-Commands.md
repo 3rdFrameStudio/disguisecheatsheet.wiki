@@ -4,7 +4,8 @@ Connect - `Every Send`
 
 # AW-UE150A 4K Integrated Camera
 
-## Preset Recalls
+## Preset 
+### Preset Recalls
 Preset 1 Recall `GET /cgi-bin/aw_ptz?cmd=%23R00&res=1 HTTP/1.0\13\10\13\10`  
 Preset 11 Recall `GET /cgi-bin/aw_ptz?cmd=%23R10&res=1 HTTP/1.0\13\10\13\10`  
 Variable Preset Recall 1-10 - `GET /cgi-bin/aw_ptz?cmd=%23R0\$&res=1 HTTP/1.0\13\10\13\10`  
@@ -12,7 +13,7 @@ Variable Preset Recall 11-99 - `GET /cgi-bin/aw_ptz?cmd=%23R\$&res=1 HTTP/1.0\13
 
 Commands are base 0 and Controllers are base 1 so Commands are offset by 1
 
-## Preset Speed Table
+### Preset Speed Table
 Preset Speed Table Fast - `GET /cgi-bin/aw_ptz?cmd=%23PST2&res=1 HTTP/1.0\13\10\13\10`  
 Preset Speed Table Slow - `GET /cgi-bin/aw_ptz?cmd=%23PST2&res=1 HTTP/1.0\13\10\13\10`  
 
