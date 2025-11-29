@@ -1,4 +1,3 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Lens | Notes | PT-RQ35K2 16:10 Min | PT-RQ35K2 16:10 Max | PT-RQ35K2 16:9 Min | PT-RQ35K2 16:9 Max |   | PT-RQ25K2 16:10 Min | PT-RQ25K2 16:10 Max | PT-RQ25K2 16:9 Min | PT-RQ25K2 16:9 Max
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 ET-D3LEU101 + ET-D3LEU100 | Snorkel | 0.370 |   | 0.370 |   |   | 0.447 |   | 0.447 |  
