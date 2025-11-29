@@ -37,11 +37,47 @@ Focus Variable - `GET /cgi-bin/aw_ptz?cmd=%23AXF\%&res=1 HTTP/1.0\13\10\13\10`
 *Needs a Hex Variable  
 
 ## Tally 
-Tally Off - `GET /cgi-bin/aw_ptz?cmd=%23TAA&res=0 HTTP/1.0\13\10\13\10`  
-Tally On - `GET /cgi-bin/aw_ptz?cmd=%23TAA&res=1 HTTP/1.0\13\10\13\10`  
+Tally Off - `GET /cgi-bin/aw_ptz?cmd=%23DA0&res=1 HTTP/1.0\13\10\13\10`  
+Tally On - `GET /cgi-bin/aw_ptz?cmd=%23DA1&res=1 HTTP/1.0\13\10\13\10`  
+Tally Variable - `GET /cgi-bin/aw_ptz?cmd=%23DA\$&res=1 HTTP/1.0\13\10\13\10`  
+
+Tally Lamp Disabled - `GET /cgi-bin/aw_ptz?cmd=%23TAE0&res=1 HTTP/1.0\13\10\13\10`  
+Tally Lamp Enabled - `GET /cgi-bin/aw_ptz?cmd=%23TAE1&res=1 HTTP/1.0\13\10\13\10`  
+
+## Scene
+Scene 1 - `GET /cgi-bin/aw_cam?cmd=XSF:1&res=1 HTTP/1.0\13\10\13\10`  
+Scene 2 - `GET /cgi-bin/aw_cam?cmd=XSF:2&res=1 HTTP/1.0\13\10\13\10`  
+Scene 3 - `GET /cgi-bin/aw_cam?cmd=XSF:3&res=1 HTTP/1.0\13\10\13\10`  
+Scene 4 - `GET /cgi-bin/aw_cam?cmd=XSF:4&res=1 HTTP/1.0\13\10\13\10`  
+
+## Iris
+Iris Auto Off - `GET /cgi-bin/aw_ptz?cmd=%23D30&res=1 HTTP/1.0\13\10\13\10`  
+Iris Auto On - `GET /cgi-bin/aw_ptz?cmd=%23D31&res=1 HTTP/1.0\13\10\13\10`  
+Iris Closed - `GET /cgi-bin/aw_ptz?cmd=%23I01&res=1 HTTP/1.0\13\10\13\10`  
+Iris Open - `GET /cgi-bin/aw_ptz?cmd=%23I99&res=1 HTTP/1.0\13\10\13\10`  
+
 
 Tally Lamp Disabled - `GET /cgi-bin/aw_ptz?cmd=%23LMP0&res=1 HTTP/1.0\13\10\13\10`  
 Tally Lamp Enabled - `GET /cgi-bin/aw_ptz?cmd=%23LMP1&res=1 HTTP/1.0\13\10\13\10`  
+
+## White Ballance
+ATW - `GET /cgi-bin/aw_cam?cmd=OAW:0&res=1 HTTP/1.0\13\10\13\10`  
+AWBA - `GET /cgi-bin/aw_cam?cmd=OAW:1&res=1 HTTP/1.0\13\10\13\10`
+AWBB - `GET /cgi-bin/aw_cam?cmd=OAW:2&res=1 HTTP/1.0\13\10\13\10`  
+3200k - `GET /cgi-bin/aw_cam?cmd=OAW:4&res=1 HTTP/1.0\13\10\13\10`  
+5600k - `GET /cgi-bin/aw_cam?cmd=OAW:5&res=1 HTTP/1.0\13\10\13\10`  
+Variable - `GET /cgi-bin/aw_cam?cmd=OAW:9&res=1 HTTP/1.0\13\10\13\10`  
+
+
+## Shutter Speed
+100 - `GET /cgi-bin/aw_cam?cmd=OSH:3&res=1 HTTP/1.0\13\10\13\10`  
+250 - `GET /cgi-bin/aw_cam?cmd=OSH:5&res=1 HTTP/1.0\13\10\13\10`  
+500 - `GET /cgi-bin/aw_cam?cmd=OSH:6&res=1 HTTP/1.0\13\10\13\10`  
+1000 - `GET /cgi-bin/aw_cam?cmd=OSH:7&res=1 HTTP/1.0\13\10\13\10`
+2000 - `GET /cgi-bin/aw_cam?cmd=OSH:8&res=1 HTTP/1.0\13\10\13\10`  
+4000 - `GET /cgi-bin/aw_cam?cmd=OSH:9&res=1 HTTP/1.0\13\10\13\10`  
+10000 - `GET /cgi-bin/aw_cam?cmd=OSH:A&res=1 HTTP/1.0\13\10\13\10`  
+Off - `GET /cgi-bin/aw_cam?cmd=OSH:0&res=1 HTTP/1.0\13\10\13\10`
 
 
 
