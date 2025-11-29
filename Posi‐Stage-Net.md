@@ -1,7 +1,7 @@
 [PSN Wireshark Disector](https://github.com/vyv/psn-dissector)
 
 
-*Opening Multicast Stream using VLC Viewer
+# Opening Multicast Stream using VLC Viewer
 * Open `VLC Viewer`
 * Click on `Media`
 * Click on `Stream...`
