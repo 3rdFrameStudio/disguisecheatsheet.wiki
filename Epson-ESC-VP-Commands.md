@@ -1,4 +1,4 @@
-***This is based on an Epson L2000U Commands but many are cross compatible***  
+***This is based on an Epson L1500U Commands but many are cross compatible***  
 ***For full list of commands follow this link [Epson Support Page](https://epson.com/Support/wa00573)***
 
 
