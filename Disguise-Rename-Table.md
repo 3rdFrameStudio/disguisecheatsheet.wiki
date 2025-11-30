@@ -3,7 +3,7 @@
 * Scroll to the bottom and on the first empty line type `isRenameTableEnabled`
 
 # Adding Tables
-## Search Table
+## Creating a Search Table
 * Create a new text document and in that document list how the base files are named
   * This will be the example `Search Table`
 ```
@@ -16,7 +16,7 @@
   * In my example each file will have the following names at the end of the file
   * This will be the `Search Table`
 
-## Replace Table
+## Creating a Replace Table
 * Create a new text document and in that document list how the other files are named
   * In my example each file will have the following names at the end of the file
   * This will be the `Replace Table`
