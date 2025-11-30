@@ -1,3 +1,5 @@
+This is based on an Epson L2000U Commands but many are cross compatible
+
 # Telnet Device Setup 
 * Port - `3629`
 * Connect - `Every Send`
