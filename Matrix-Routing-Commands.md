@@ -20,4 +20,4 @@ Set the value of `blackMagicMatrixSendDelay` to match the corresponding values
 * For the 12G-SDI model `10`.
 * For larger 12g Matrices higher values may be needed such as 20 for the 80x80
 
-[Here's a tool to sent test commands outside of disguise](https://www.putty.org/)
+[Here's a tool to sent test commands outside of disguise](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
