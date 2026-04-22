@@ -1,5 +1,6 @@
-# PT‐RQ25K2 Lensing
-Lens | Notes | PT-RQ25K2 16:10 Min | PT-RQ25K2 16:10 Max | PT-RQ25K2 16:9 Min | PT-RQ25K2 16:9 Max
+# PT-RQ25K 
+Also PT-RZ24K PT-RQ18K PT-RZ17K PT-RZ14K  Lensing
+Lens | Notes | 16:10 Min | 16:10 Max | 16:9 Min | 16:9 Max
 -- | -- | -- | -- | -- | --
 ET-D3LEU101 + ET-D3LEU100 | Snorkel | 0.447 |   | 0.447 |  
 ET-D3LEW201 + ET-D3LEW200 | Snorkel | 0.779 | 1.02 | 0.78 | 1.02
@@ -17,10 +18,8 @@ ET-D75LE40 |   | 5.55 | 8.86 | 5.55 | 8.87
 ET-D3LET80 + ET-D75LE8 |   | 8.83 | 16.6 | 8.83 | 16.6
 ET-D75LE95 | Backwards for Cycs | 0.436 |   | 0.436 |  
 
-
-
-# PT‐RQ35K2 Lensing
-Lens | Notes | PT-RQ35K2 16:10 Min | PT-RQ35K2 16:10 Max | PT-RQ35K2 16:9 Min | PT-RQ35K2 16:9 Max
+# PT‐RQ35K2 + PT-RZ34K Lensing
+Lens | Notes | 16:10 Min | 16:10 Max | 16:9 Min | 16:9 Max
 -- | -- | -- | -- | -- | --
 ET-D3LEU101 + ET-D3LEU100 | Snorkel | 0.370 |   | 0.370 |  
 ET-D3LEW201 + ET-D3LEW200 | Snorkel | 0.645 | 0.850 | 0.646 | 0.851
@@ -37,3 +36,13 @@ ET-D3LET40 |   | 4.610 | 7.410 | 4.610 | 7.410
 ET-D75LE40 |   | 4.620 | 7.380 | 4.620 | 7.380
 ET-D3LET80 + ET-D75LE8 |   | 7.340 | 13.800 | 7.340 | 13.800
 ET-D75LE95 | Backwards for Cycs | 0.364 |   | 0.364 |  
+
+# PT-RQ50KU Lensing
+Lens | Notes | 16:10 Min | 16:10 Max | 17:9 Min | 17:9 Max
+-- | -- | -- | -- | -- | --
+ET-D3QW300 |   | 1.32 | 2.02 |  1.11 | 1.70
+ET-D3QS400 |   | 1.70 | 2.48 |  1.43 | 2.09
+ET-D3QT500 |   | 2.36 | 4.03 |  2.00 | 3.41
+ET-D3QT600 |   | 3.19 | 4.60 |  2.69 | 3.88
+ET-D3QT700 |   | 4.61 | 6.49 |  3.89 | 5.47
+ET-D3QT800 |   | 5.89 | 9.21 |  4.97 | 7.76
