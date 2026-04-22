@@ -3,7 +3,7 @@
   * Username -`dispadmin`
   * Password - `@Panasonic`
 
-### PTZ
+### Cameras
   * Username -`admin`
   * Password - `12345`
 
