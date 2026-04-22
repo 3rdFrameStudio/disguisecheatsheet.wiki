@@ -1,13 +1,19 @@
 # Panasonic
 ### Projectors
-  * Username -`dispadmin`  
+  * Username -`dispadmin`
   * Password - `@Panasonic`
 
 ### PTZ
-  * Username -`admin`  
-  * Password - `12345`  
+  * Username -`admin`
+  * Password - `12345`
 
 # Epson
 ### Projectors
-  * Username -`EPSONWEB`  
-  * Password - `password`  
+  * Username -`EPSONWEB`
+  * Password - `password`
+
+# Barco
+### Projectors
+  * Username -`EPSONWEB`
+  * Password - `password`
+  * IP address - `https://<IP_address>:99999`
